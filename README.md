@@ -11,6 +11,9 @@
 
 [**Открыть демо**](https://cinescope-psi-seven.vercel.app)
 
+[![CI](https://img.shields.io/github/actions/workflow/status/obsidiantide/cinescope/ci.yml?branch=main&style=flat-square&label=CI)](https://github.com/obsidiantide/cinescope/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/github/v/release/obsidiantide/cinescope?sort=semver&style=flat-square)](https://github.com/obsidiantide/cinescope/releases)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue?style=flat-square)](LICENSE)
 ![React](https://img.shields.io/badge/React-19-61DAFB?style=flat-square&logo=react&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-7-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![Three.js](https://img.shields.io/badge/Three.js-r187-000000?style=flat-square&logo=threedotjs&logoColor=white)
@@ -175,3 +178,7 @@ npm run preview   # просмотр собранной версии
 - [ ] Подключение платёжного шлюза и отправка билетов на e-mail
 - [ ] Аккаунты пользователей и админ-панель для расписания и цен
 - [ ] Трейлеры, отзывы, бар и комбо-наборы при покупке
+
+## Лицензия
+
+[MIT](LICENSE) © 2026 Muzaffar Nasirov
