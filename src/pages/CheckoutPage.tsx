@@ -65,7 +65,14 @@ export function CheckoutPage() {
     setError(null)
     if (form.phone.replace(/\D/g, '').length !== 7) return setError('Укажите номер телефона полностью')
     if (method === 'card') {
-      if (!/^\d{2}\/\d{2}$/.test(form.expiry)) return setError('Укажите срок действия в формате ММ/ГГ')
+      const exp = /^(\d{2})\/(\d{2})$/.exec(form.expiry)
+      if (!exp) return setError('Укажите срок действия в формате ММ/ГГ')
+      const month = Number(exp[1])
+      if (month < 1 || month > 12) return setError('Месяц в сроке действия — от 01 до 12')
+      const now = new Date()
+      const year = 2000 + Number(exp[2])
+      if (year < now.getFullYear() || (year === now.getFullYear() && month < now.getMonth() + 1))
+        return setError('Срок действия карты истёк')
       if (form.cvc.length !== 3) return setError('CVC — три цифры на обороте карты')
     }
     setPaying(true)
